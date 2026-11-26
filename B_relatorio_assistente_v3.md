@@ -2,6 +2,8 @@
 
 **Data de corte da pesquisa documental:** 25 de novembro de 2026.
 
+**Nota de revisão complementar (26/11/2026):** verificação pontual de fontes normativas e complementação da matriz após avaliação preliminar. As consultas adicionais têm data própria; as auditorias históricas não foram alteradas.
+
 A avaliação documental do atendimento telefônico ao Seguro-Desemprego na Caixa Econômica Federal (CAIXA) — concentrado no Atendimento CAIXA Cidadão (`0800 726 0207`) — exige superar a leitura simplista de um "mandato contratual estrito" sem obrigações de atendimento ou trocas de dados. A leitura integral do arquivo do Termo de Contrato nº 07/2026 e de seu Termo de Referência (TR), assinado em **16/04/2026** com vigência de **16/04/2026 a 16/04/2031** e remuneração de **R$ 2,25 por parcela paga** em item único (estimativa de 170.366.759 parcelas e R$ 383.325.207,75 em cinco anos, ou R$ 76.665.041,55/ano e R$ 6.388.753,46/mês), demonstra que o instrumento prevê o envio diário de arquivos de movimento liquidado à **DATAPREV/SEPRT**, contempla lotes semanais do Ministério do Trabalho e Emprego (MTE), prevê um **Instrumento de Medição de Resultado (IMR)** no Anexo V (cujo conteúdo não consta do PDF publicado, configurando lacuna documental), admite a subcontratação de serviços acessórios incluindo **atendimento ao público** (item 4.6.1.1 do TR) e atribui expressamente à CAIXA a realização de bloqueios preventivos de cartões/senhas e o **atendimento aos beneficiários que tiverem seus benefícios bloqueados** (itens 5.3.23.1 e 5.3.23.5 do TR).
 
 Simultaneamente, a entrada em vigor do Decreto nº 13.135/2026 em 2 de novembro de 2026 (após *vacatio legis* de 20 dias) requer avaliação jurídica cautelosa e prévia. Embora o Seguro-Desemprego constitua política pública e direito social custeado pelo Fundo de Amparo ao Trabalhador (FAT), o TR (item 5.3.1) qualifica a operação de pagamento como serviço de pagamento nos termos da **Lei nº 12.865/2013** (arts. 6º, 9º e 15) e da regulamentação do Banco Central do Brasil (BCB), além de o TR (item 5.3.24.1) mencionar o Código de Defesa do Consumidor (CDC) na cláusula de proteção de dados e de a Poupança Social Digital (Lei nº 14.075/2020) envolver relação bancária sujeita à **Resolução CMN nº 4.949/2021**. Assim, a avaliação de conformidade do `0800 726 0207` configura **risco jurídico a ser avaliado por parecer prévio** antes de alterações estruturais na URA.
@@ -21,9 +23,38 @@ Para assegurar rastreabilidade e rigor epistêmico, cada achado relevante é cla
 | **N6** | Números e operações do SDPA (">700 mil", Operação Indefeso, Portaria 646, R$ 5,8 bi vs. R$ 5,9 bi) | **(a) Corrigido + (c) Pendente** | Substituída a soma inflada pelos atos individuais reportados, substituída a menção sem lastro pela Operação Big Fish e mantida a verificação de pendências sem tratar ausência de confirmação como erro comprovado. |
 | **N7** | Lei 15.455/2026 (ingresso em residência não confirmado e data de corte da Res. CODEFAT 1.043/2026) | **(a) Corrigido + (c) Pendente** | Ajustado o escopo confirmado da Lei 15.455/2026 (DOU 02/07/2026, p. 1) e registrada a divergência sobre a data de corte da Res. 1.043/2026 (02/06 ou 02/07/2026) como ponto aberto na RII-04. |
 | **N8 e N11** | Ordem de pagamento (TR 5.3.8.4), item único tarifável e Estatuto da Pessoa Idosa | **(a) Corrigido** | Reproduzidos os 5 níveis de pagamento do TR 5.3.8.4, corrigido para item único tarifável (R$ 2,25) e atualizada a denominação para Estatuto da Pessoa Idosa (Lei 14.423/2022). |
-| **N9 e N10** | Detalhes normativos novos e incidência do Decreto 9.094/2017 e Lei 14.129/2021 | **(a) Corrigido** | Removida a afirmação sem ressalva de incidência do Decreto 9.094/2017 e da Lei 14.129/2021 sobre a CAIXA como agente pagador, remetendo-a à RII-01. |
-| **N12 e Corr. 1–2** | Apêndice, B8, MP 1.323/2025 -> Lei 15.399/2026 e *float* vs. SELIC | **(a) Corrigido** | Alinhado o apêndice (incluindo B8), corrigida a base legal do SDPA para MP 1.323/2025 -> Lei 15.399/2026 (marco de 01/11/2025 sobre períodos de defeso a partir da MP de 04/11/2025) e limitado o *float* a saldos creditados. |
+| **N9** | Detalhes normativos e operacionais sem fonte | **(a) Corrigido + (c) Pendente** | Confirmadas em fonte oficial do BCB a [Resolução CMN 4.949/2021](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=4949&tipo=RESOLU%C3%87%C3%83O+CMN) e a [Resolução CMN 5.117/2024](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5117&tipo=RESOLU%C3%87%C3%83O+CMN), art. 5º. Os demais detalhes específicos da v2 (Resolução CA 407/Ata 449, atas COAUD 572/603, art. 145 da Portaria MTP 671/2021 e autenticação em duas etapas do PesqBrasil) não foram confirmados nesta revisão; não são utilizados como fatos específicos comprovados na v3. A atuação do COAUD neste serviço continua a verificar. Ver registro abaixo. |
+| **N10** | Incidência do Decreto 9.094/2017 e Lei 14.129/2021 | **(a) Corrigido** | Removida a afirmação sem ressalva de incidência sobre a CAIXA como agente pagador, remetendo-a à RII-01. |
+| **N12** | Apêndice superestima rastreabilidade, omite B8 e conta incorretamente o grupo E | **(a) Corrigido + (c) Pendente** | B8 tratado explicitamente abaixo; grupo E identificado pelas seis entradas da seção 6 da auditoria v1, sem numeração fictícia. Links oficiais do Decreto 13.135/2026 e das resoluções CMN foram recuperados. URLs restantes não verificadas são identificadas individualmente no registro de lacunas abaixo; não se declara rastreabilidade integral. |
+| **B8 (auditoria v1)** | Encaminhamentos repetidos sem dados de rechamada, transferência ou reincidência | **(a) Corrigido + (c) Pendente** | Hipótese de baixa confiança, não fato demonstrado; as oportunidades de integração são condicionais. RII-02/RII-04 devem medir rechamada, transferência, reincidência e desfecho por motivo e canal. |
+| **Correções 1–2 da auditoria v2** | Base legal SDPA e float versus SELIC | **(a) Corrigido** | Corrigida a base legal do SDPA para MP 1.323/2025 → Lei 15.399/2026 (marco de 01/11/2025 sobre períodos de defeso a partir da MP de 04/11/2025) e limitado o float a saldos creditados. |
 | **Itens em aberto (Seção 4c)** | IMR (Anexo V), bloqueios preventivos, parecer do Decreto 13.135/2026, finalidade LGPD, corte das 6 parcelas, RGP e pendências da v1 | **(c) Marcado como pendente / em aberto** | Todos os pontos abertos foram explicitamente mapeados como lacunas documentais ou requisições internas (RII-01 a RII-05) sem inflar conclusões. |
+
+
+### Registro complementar de fontes e lacunas (N9 e N12)
+
+**Verificações oficiais em 26/11/2026:**
+
+- [Resolução CMN nº 4.949, de 30/09/2021](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=4949&tipo=RESOLU%C3%87%C3%83O+CMN) — art. 1º: disciplina o relacionamento das instituições financeiras com clientes e usuários de produtos e serviços. O enquadramento específico do atendimento ao benefício social permanece sujeito ao parecer RII-01; a confirmação da norma não comprova a conformidade da URA.
+- [Resolução CMN nº 5.117, de 25/01/2024](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=5117&tipo=RESOLU%C3%87%C3%83O+CMN) — art. 5º: altera a Resolução CMN 4.949/2021, com efeitos a partir de 01/03/2024 conforme o texto consolidado do BCB.
+- [Decreto nº 13.135, de 09/10/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) — arts. 1º e 3º: disciplina o SAC nas relações de consumo e define seus canais e finalidade; permanece necessária a delimitação jurídica do 0800 726 0207.
+
+**[Informação Indisponível / Lacuna Documental]** As referências abaixo não tiveram seus documentos originais e endereços diretos confirmados nesta revisão pontual. As referências nominais e os dados históricos do dossiê não equivalem a nova comprovação independente. Quando a informação depende dessas fontes, sua classificação como fato deve ser lida como provisória até conferência primária; não se atribui data de acesso ou edição do DOU não verificada.
+
+| Referência pendente (N9/N12) | Providência e limite |
+| --- | --- |
+| Relatórios da Ouvidoria CAIXA 1S/2024 e 2S/2024 | Recuperar PDFs oficiais, páginas e séries; dados agregados não demonstram desempenho do Seguro-Desemprego (RII-05). |
+| Atas COAUD 572 e 603; Resolução CA 407/Ata 449 | Recuperar documentos oficiais; não confirmar atos específicos ou atuação na fila social sem evidência (RII-03). |
+| Ranking BCB 4T/2024 | Recuperar série oficial e metodologia; não inferir desempenho da fila social (RII-05). |
+| TC 000.890/2025-1 | Recuperar deliberação e relatório primário do TCU; números citados permanecem sujeitos a conferência. |
+| Acórdãos TCU 148/2023 e 186/2026 | Recuperar textos oficiais e verificar objeto e pertinência; não vincular automaticamente à fila da URA (RII-03). |
+| Portaria MTP 671/2021, art. 145 | Confirmar redação e fundamento do prazo específico do eSocial antes de utilizá-lo como fato. |
+| Autenticação em duas etapas do PesqBrasil | Confirmar ato ou comunicado oficial do MPA; não afirmar implementação comprovada. |
+| Demais referências sem URL direta, data de acesso ou página/edição | Recuperar documento primário e localização exata antes de considerar completa a rastreabilidade (C1). |
+
+**Contagem E:** a seção 6 da primeira auditoria apresenta seis entradas, incluindo o CDC como sexta entrada e dois atos na quinta. Não se trata de cinco normas individualmente numeradas. A base jurídica do SDPA e a ressalva de incidência das normas de governo digital foram tratadas nas correções 1–2 e N10.
+
+**B8:** a hipótese de encaminhamentos repetidos entre instituições tem confiança baixa e não possui evidência empírica de frequência, transferência ou reincidência. A integração proposta é condicional à medição dessas ocorrências e de seus desfechos, sem prometer redução comprovada.
 
 ---
 
@@ -81,6 +112,8 @@ A jornada dos diferentes perfis de cidadão — trabalhador formal, doméstico, 
 
 ## 4. Análise de Governança, Conflitos e Lacunas de Integração
 
+**[Inferência Analítica — B8; confiança baixa]** Encaminhamentos repetidos entre instituições constituem risco hipotético, não ciclo empiricamente comprovado. RII-02 e RII-04 devem apurar rechamadas, transferências, reincidência e resolução após encaminhamento, por motivo e canal, respeitando a LGPD.
+
 **[Fato Comprovado]** O Termo de Contrato nº 07/2026 e seu TR (assinado em 16/04/2026; vigência de 16/04/2026 a 16/04/2031; remuneração de R$ 2,25 por parcela paga em item único; 170.366.759 parcelas e R$ 383.325.207,75 estimados em 5 anos) contêm disposições diretamente relevantes para a URA e a integração sistêmica que não haviam sido retratadas na v2:
 * **Fluxos de dados e arquivos:** O TR item 5.3.8.17 determina o envio diário, em dias úteis, à **DATAPREV/SEPRT** dos arquivos de movimento diário liquidado por modalidade de benefício, além de envolver lotes semanais do MTE para a CAIXA, arquivo de retorno e batimento com a base de CPF da Receita Federal.
 * **Bloqueios preventivos e dever de atendimento:** O TR item 5.3.23 ("Mitigação de Risco") prevê que a CAIXA efetue bloqueios preventivos de cartões e senhas diante de indícios de irregularidade ou inconsistência cadastral (item 5.3.23.1) e impõe à CAIXA a responsabilidade pelo **atendimento aos beneficiários que tiverem seus benefícios bloqueados** (item 5.3.23.5).
@@ -126,4 +159,4 @@ A jornada dos diferentes perfis de cidadão — trabalhador formal, doméstico, 
 | **2. Auditoria do IMR (Anexo V), bloqueios (TR 5.3.23.5) e finalidade LGPD (cláusula 10.3 vs. TR 5.3.24.2)** | Cobrir lacuna do Anexo V, estruturar atendimento a bloqueios e resolver tensão de finalidade de dados. | Alto. | Alta. | **Alta (30–60 dias)** — Governança interna. |
 | **3. Atualização de páginas, acessibilidade (`0800 726 2492`) e Estatuto da Pessoa Idosa** | Reduzir falhas de descobribilidade, inconsistências legadas e barreiras de acesso. | Alto. | Muito Alta. | **Alta (15–30 dias)** — Autonomia da CAIXA. |
 | **4. Clareza de motivos de bloqueio, calendário pós-lote e corte das 6 parcelas** | Melhorar orientação sobre calendário (TR 5.3.4.1/5.3.6.1), bloqueios, contestação no MTE (TR 5.3.14) e regra de 6 parcelas. | Muito Alto. | Muito Alta. | **Média-Baixa (6–12 meses)** — Articulação MTE/DATAPREV/CAIXA. |
-| **5. Integração de atendimento e revisão de custos/SLAs de BPO** | Reduzir rupturas entre canais e alinhar metas de BPO e remuneração contratual. | Alto. | Alta. | **Baixa/Complexa (12+ meses)** — Interinstitucional e contratual. |
+| **5. Integração de atendimento e revisão de custos/SLAs de BPO** | Investigar rupturas entre canais e, se confirmadas, buscar sua redução; alinhar metas de BPO e remuneração contratual. | Alto. | Alta. | **Baixa/Complexa (12+ meses)** — Interinstitucional e contratual. |
