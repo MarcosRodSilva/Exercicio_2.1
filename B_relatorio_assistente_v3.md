@@ -6,7 +6,24 @@ A avaliação documental do atendimento telefônico ao Seguro-Desemprego na Caix
 
 Simultaneamente, a entrada em vigor do Decreto nº 13.135/2026 em 2 de novembro de 2026 (após *vacatio legis* de 20 dias) requer avaliação jurídica cautelosa e prévia. Embora o Seguro-Desemprego constitua política pública e direito social custeado pelo Fundo de Amparo ao Trabalhador (FAT), o TR (item 5.3.1) qualifica a operação de pagamento como serviço de pagamento nos termos da **Lei nº 12.865/2013** (arts. 6º, 9º e 15) e da regulamentação do Banco Central do Brasil (BCB), além de o TR (item 5.3.24.1) mencionar o Código de Defesa do Consumidor (CDC) na cláusula de proteção de dados e de a Poupança Social Digital (Lei nº 14.075/2020) envolver relação bancária sujeita à **Resolução CMN nº 4.949/2021**. Assim, a avaliação de conformidade do `0800 726 0207` configura **risco jurídico a ser avaliado por parecer prévio** antes de alterações estruturais na URA.
 
-Para assegurar rastreabilidade e rigor epistêmico, cada achado relevante é classificado como **[Fato Comprovado]**, **[Inferência Analítica]** (com premissas explícitas e grau de confiança) ou **[Informação Indisponível / Lacuna Documental]**, indicando-se quando uma alegação consta de fonte secundária ou permanece pendente de verificação documental. O **Apêndice** ao final consolida a rastreabilidade das falhas da v1 e da v2.
+Para assegurar rastreabilidade e rigor epistêmico, cada achado relevante é classificado como **[Fato Comprovado]**, **[Inferência Analítica]** (com premissas explícitas e grau de confiança) ou **[Informação Indisponível / Lacuna Documental]**, indicando-se quando uma alegação consta de fonte secundária ou permanece pendente de verificação documental. O **Apêndice** a seguir consolida a rastreabilidade das falhas da v1 e da v2.
+
+---
+
+## Apêndice: Rastreabilidade da Auditoria (audit_v1 e B_relatorio_auditoria_v2.md)
+
+| Item | Ponto Auditado | Decisão na v3 | Tratamento Efetuado |
+| --- | --- | --- | --- |
+| **N1** | Leitura integral do Contrato nº 07/2026 e TR (DATAPREV, 16/04/2026, IMR/Anexo V) | **(a) Corrigido + (c) Pendente** | Rebatidas as afirmações incorretas da v2; citados envio diário à DATAPREV/SEPRT (TR 5.3.8.17), assinatura em 16/04/2026 (vigência até 16/04/2031) e IMR (TR 7.1), marcando o conteúdo do Anexo V como lacuna documental. |
+| **N2 e N2b** | Tese de abertura, TR 5.3.23.1/5.3.23.5, TR 4.6.1.1, TR 5.3.14, TR 5.3.4.1/5.3.6.1, TR 5.3.16 e Lei 12.865/2013 | **(a) Corrigido** | Reescritas abertura e Seções 2, 4 e 5 incorporando os dispositivos do TR e a qualificação como serviço de pagamento (Lei 12.865/2013) e menção ao CDC no TR (item 5.3.24.1) como insumos da RII-01. |
+| **N3** | Tensão de finalidade entre cláusula 10.3 do contrato e TR 5.3.24.2 | **(a) Corrigido** | Registrada a contradição documental no próprio contrato/TR e incluída na Seção 5 e na RII-05. |
+| **N4 e N5** | Prazo de 30 dias (cláusula 8.1.10.1) e art. 24 da Lei 7.998/1990 | **(a) Corrigido** | Restrito o prazo de 30 dias às solicitações/reclamações da execução contratual e corrigida a atribuição da competência do MTE. |
+| **N6** | Números e operações do SDPA (">700 mil", Operação Indefeso, Portaria 646, R$ 5,8 bi vs. R$ 5,9 bi) | **(a) Corrigido + (c) Pendente** | Substituída a soma inflada pelos atos individuais reportados, substituída a menção sem lastro pela Operação Big Fish e mantida a verificação de pendências sem tratar ausência de confirmação como erro comprovado. |
+| **N7** | Lei 15.455/2026 (ingresso em residência não confirmado e data de corte da Res. CODEFAT 1.043/2026) | **(a) Corrigido + (c) Pendente** | Ajustado o escopo confirmado da Lei 15.455/2026 (DOU 02/07/2026, p. 1) e registrada a divergência sobre a data de corte da Res. 1.043/2026 (02/06 ou 02/07/2026) como ponto aberto na RII-04. |
+| **N8 e N11** | Ordem de pagamento (TR 5.3.8.4), item único tarifável e Estatuto da Pessoa Idosa | **(a) Corrigido** | Reproduzidos os 5 níveis de pagamento do TR 5.3.8.4, corrigido para item único tarifável (R$ 2,25) e atualizada a denominação para Estatuto da Pessoa Idosa (Lei 14.423/2022). |
+| **N9 e N10** | Detalhes normativos novos e incidência do Decreto 9.094/2017 e Lei 14.129/2021 | **(a) Corrigido** | Removida a afirmação sem ressalva de incidência do Decreto 9.094/2017 e da Lei 14.129/2021 sobre a CAIXA como agente pagador, remetendo-a à RII-01. |
+| **N12 e Corr. 1–2** | Apêndice, B8, MP 1.323/2025 -> Lei 15.399/2026 e *float* vs. SELIC | **(a) Corrigido** | Alinhado o apêndice (incluindo B8), corrigida a base legal do SDPA para MP 1.323/2025 -> Lei 15.399/2026 (marco de 01/11/2025 sobre períodos de defeso a partir da MP de 04/11/2025) e limitado o *float* a saldos creditados. |
+| **Itens em aberto (Seção 4c)** | IMR (Anexo V), bloqueios preventivos, parecer do Decreto 13.135/2026, finalidade LGPD, corte das 6 parcelas, RGP e pendências da v1 | **(c) Marcado como pendente / em aberto** | Todos os pontos abertos foram explicitamente mapeados como lacunas documentais ou requisições internas (RII-01 a RII-05) sem inflar conclusões. |
 
 ---
 
@@ -110,20 +127,3 @@ A jornada dos diferentes perfis de cidadão — trabalhador formal, doméstico, 
 | **3. Atualização de páginas, acessibilidade (`0800 726 2492`) e Estatuto da Pessoa Idosa** | Reduzir falhas de descobribilidade, inconsistências legadas e barreiras de acesso. | Alto. | Muito Alta. | **Alta (15–30 dias)** — Autonomia da CAIXA. |
 | **4. Clareza de motivos de bloqueio, calendário pós-lote e corte das 6 parcelas** | Melhorar orientação sobre calendário (TR 5.3.4.1/5.3.6.1), bloqueios, contestação no MTE (TR 5.3.14) e regra de 6 parcelas. | Muito Alto. | Muito Alta. | **Média-Baixa (6–12 meses)** — Articulação MTE/DATAPREV/CAIXA. |
 | **5. Integração de atendimento e revisão de custos/SLAs de BPO** | Reduzir rupturas entre canais e alinhar metas de BPO e remuneração contratual. | Alto. | Alta. | **Baixa/Complexa (12+ meses)** — Interinstitucional e contratual. |
-
----
-
-## Apêndice: Rastreabilidade da Auditoria (audit_v1 e B_relatorio_auditoria_v2.md)
-
-| Item | Ponto Auditado | Decisão na v3 | Tratamento Efetuado |
-| --- | --- | --- | --- |
-| **N1** | Leitura integral do Contrato nº 07/2026 e TR (DATAPREV, 16/04/2026, IMR/Anexo V) | **(a) Corrigido + (c) Pendente** | Rebatidas as afirmações incorretas da v2; citados envio diário à DATAPREV/SEPRT (TR 5.3.8.17), assinatura em 16/04/2026 (vigência até 16/04/2031) e IMR (TR 7.1), marcando o conteúdo do Anexo V como lacuna documental. |
-| **N2 e N2b** | Tese de abertura, TR 5.3.23.1/5.3.23.5, TR 4.6.1.1, TR 5.3.14, TR 5.3.4.1/5.3.6.1, TR 5.3.16 e Lei 12.865/2013 | **(a) Corrigido** | Reescritas abertura e Seções 2, 4 e 5 incorporando os dispositivos do TR e a qualificação como serviço de pagamento (Lei 12.865/2013) e menção ao CDC no TR (item 5.3.24.1) como insumos da RII-01. |
-| **N3** | Tensão de finalidade entre cláusula 10.3 do contrato e TR 5.3.24.2 | **(a) Corrigido** | Registrada a contradição documental no próprio contrato/TR e incluída na Seção 5 e na RII-05. |
-| **N4 e N5** | Prazo de 30 dias (cláusula 8.1.10.1) e art. 24 da Lei 7.998/1990 | **(a) Corrigido** | Restrito o prazo de 30 dias às solicitações/reclamações da execução contratual e corrigida a atribuição da competência do MTE. |
-| **N6** | Números e operações do SDPA (">700 mil", Operação Indefeso, Portaria 646, R$ 5,8 bi vs. R$ 5,9 bi) | **(a) Corrigido + (c) Pendente** | Substituída a soma inflada pelos atos individuais reportados, substituída a menção sem lastro pela Operação Big Fish e mantida a verificação de pendências sem tratar ausência de confirmação como erro comprovado. |
-| **N7** | Lei 15.455/2026 (ingresso em residência não confirmado e data de corte da Res. CODEFAT 1.043/2026) | **(a) Corrigido + (c) Pendente** | Ajustado o escopo confirmado da Lei 15.455/2026 (DOU 02/07/2026, p. 1) e registrada a divergência sobre a data de corte da Res. 1.043/2026 (02/06 ou 02/07/2026) como ponto aberto na RII-04. |
-| **N8 e N11** | Ordem de pagamento (TR 5.3.8.4), item único tarifável e Estatuto da Pessoa Idosa | **(a) Corrigido** | Reproduzidos os 5 níveis de pagamento do TR 5.3.8.4, corrigido para item único tarifável (R$ 2,25) e atualizada a denominação para Estatuto da Pessoa Idosa (Lei 14.423/2022). |
-| **N9 e N10** | Detalhes normativos novos e incidência do Decreto 9.094/2017 e Lei 14.129/2021 | **(a) Corrigido** | Removida a afirmação sem ressalva de incidência do Decreto 9.094/2017 e da Lei 14.129/2021 sobre a CAIXA como agente pagador, remetendo-a à RII-01. |
-| **N12 e Corr. 1–2** | Apêndice, B8, MP 1.323/2025 -> Lei 15.399/2026 e *float* vs. SELIC | **(a) Corrigido** | Alinhado o apêndice (incluindo B8), corrigida a base legal do SDPA para MP 1.323/2025 -> Lei 15.399/2026 (marco de 01/11/2025 sobre períodos de defeso a partir da MP de 04/11/2025) e limitado o *float* a saldos creditados. |
-| **Itens em aberto (Seção 4c)** | IMR (Anexo V), bloqueios preventivos, parecer do Decreto 13.135/2026, finalidade LGPD, corte das 6 parcelas, RGP e pendências da v1 | **(c) Marcado como pendente / em aberto** | Todos os pontos abertos foram explicitamente mapeados como lacunas documentais ou requisições internas (RII-01 a RII-05) sem inflar conclusões. |
